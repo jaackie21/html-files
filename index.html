@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Online Portfolio</title>
+ 
+  <!-- Minimal CSS to match the look/feel in the sample -->
+<style>
+    /* Base layout */
+    body{
+      margin:0;
+      background:#d3d3d3;           /* light gray */
+      font-family: Georgia, "Times New Roman", Times, serif;
+      color:#111;
+      display:flex;
+      min-height:100vh;
+      align-items:flex-start;
+      justify-content:center;
+    }
+    .wrap{
+      width:clamp(320px, 92vw, 760px);
+      text-align:center;
+      background:transparent;
+      padding:28px 18px 42px;
+    }
+ 
+    /* Headings and links */
+    h1{
+      margin:0 0 6px 0;
+      font-size: clamp(28px, 4.5vw, 36px);
+      font-weight:700;
+      color:#222;
+    }
+    /* Name styled like a link (blue + underline on hover) */
+    .name{
+      display:inline-block;
+      margin:0 0 14px 0;
+      font-size: clamp(18px, 3.5vw, 24px);
+      color:#1a0dab;               /* classic link blue */
+      text-decoration: none;
+      font-weight:600;
+    }
+    .name:hover{ text-decoration: underline; }
+ 
+    /* Photo */
+    .photo{
+      width: 230px;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #999;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.15);
+      display:block;
+      margin: 10px auto 16px;
+      background:#ccc;
+    }
+ 
+    /* Divider line */
+    hr{
+      border:0;
+      border-top:1px solid #a8a8a8;
+      margin: 16px 0 14px;
+    }
+ 
+    /* Links row */
+    .links{
+      display:flex;
+      gap:18px;
+      justify-content:center;
+      align-items:center;
+      margin: 6px 0 14px;
+      flex-wrap: wrap;
+    }
+    a{
+      color:#1a0dab;
+      text-decoration: underline;  /* like the sample */
+      font-size:18px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+ 
+    /* Taglines */
+    .tagline{
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 18px;
+      color:#111;
+      margin: 14px 0;
+    }
+    .muted{ color:#222; }
+ 
+    /* Button */
+    .btn{
+      margin-top: 12px;
+      background:#e6e6e6;
+      color:#111;
+      border:1px solid #999;
+      padding:8px 14px;
+      border-radius:4px;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 14px;
+      cursor:pointer;
+    }
+    .btn:hover{ background:#ddd; }
+ 
+    /* Small screens */
+    @media (max-width: 420px){
+      .photo{ width: 200px; height: 200px; }
+      .tagline{ font-size: 16px; }
+      a{ font-size:16px; }
+    }
+</style>
+</head>
+<body>
+<main class="wrap">
+<!-- Title -->
+<h1>My Online Portfolio</h1>
+ 
+    <!-- Name (styled like a link) -->
+<!-- If you have a personal site or PDF CV, place its URL in href -->
+    #Jia Qi</a>
+ 
+    <!-- Photo (place image.png in the same folder as index.html) -->
+<img
+      class="photo"
+      src="https://image2url.com/r2/default/images/1770605320812-83bd8a32-708c-488f-85e6-7fe0c85cb9ba.jpg"
+      alt="Portrait of Jackie"
+     
+<p> <a href="https://codepen.io/Jia-Qi-CHEE/pen/xbOdPZE">My Blog<a>
+  
+  <p> <a href="25GM081@student.sism.edu.my">My Email<a>
+    
+    <p> <a href="https://web.toddleapp.com/platform/6760/courses">My school website<a>
+ 
+    <!-- Taglines (two lines with pipes like the sample) -->
+<p class="tagline">
+   Student from SISM
+</p>
+<p class="tagline muted">
+     9 Orchid
+</p>
+ 
+    <!-- Button -->
+<button class="btn" type="button" onclick="alert('Thanks for visiting! More info coming soon.')">
+      More Info
+</button>
+</main>
+</body>
+</html>
